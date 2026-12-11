@@ -1,0 +1,69 @@
+/*
+ * Design tokens: the single source of truth for Guint's look.
+ * Components use these variables only, never raw hex values.
+ *
+ * Contrast (WCAG AA needs 4.5:1 for body text):
+ *   ink on cream 16:1, ink on tomato 5.5:1, ink on sunflower 9.6:1,
+ *   white on cobalt 5.3:1, white on pine 5.0:1.
+ *   Never put white text on tomato (3.1:1) or sunflower (1.8:1).
+ */
+:root {
+  /* Base */
+  --color-bg: #fff6e5; /* cream */
+  --color-surface: #ffffff;
+  --color-ink: #1b1b1f;
+  --color-ink-muted: #5a5750;
+  --color-line-rule: #1b1b1f;
+
+  /* Palette: "Idaho sunrise" */
+  --color-tomato: #ff5a1f;
+  --color-sunflower: #ffb400;
+  --color-cobalt: #1f5bff;
+  --color-pine: #187a4f;
+
+  /* Transit lines (one color each) and the text color that is readable on it */
+  --line-settle: var(--color-tomato);
+  --line-settle-on: var(--color-ink);
+  --line-money: var(--color-sunflower);
+  --line-money-on: var(--color-ink);
+  --line-work: var(--color-cobalt);
+  --line-work-on: #ffffff;
+
+  /* Typography: the phone's own fonts, rounded where available (no font downloads) */
+  --font-sans: ui-rounded, 'SF Pro Rounded', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --text-xs: 0.8125rem; /* 13px */
+  --text-sm: 0.9375rem; /* 15px */
+  --text-md: 1.0625rem; /* 17px, body */
+  --text-lg: 1.375rem; /* 22px */
+  --text-xl: 1.875rem; /* 30px */
+  --text-2xl: 2.5rem; /* 40px, page titles */
+  --weight-body: 450;
+  --weight-strong: 700;
+  --weight-display: 850;
+  --leading-tight: 1.1;
+  --leading-body: 1.5;
+
+  /* Spacing: 4px scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* Shape: the bold "poster" look = thick outline + hard offset shadow */
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-pill: 999px;
+  --border-bold: 2px solid var(--color-line-rule);
+  --shadow-pop: 4px 4px 0 var(--color-ink);
+  --shadow-pop-pressed: 1px 1px 0 var(--color-ink);
+
+  /* Layout */
+  --content-max: 640px;
+  --tabbar-height: 68px;
+
+  /* Focus ring, visible on every background */
+  --focus-ring: 0 0 0 3px var(--color-bg), 0 0 0 6px var(--color-cobalt);
+}

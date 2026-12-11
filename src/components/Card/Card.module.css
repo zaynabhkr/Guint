@@ -1,0 +1,17 @@
+.card {
+  background: var(--color-surface);
+  border: var(--border-bold);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-pop);
+  padding: var(--space-4) var(--space-5);
+}
+
+.settle {
+  border-left: 10px solid var(--line-settle);
+}
+.money {
+  border-left: 10px solid var(--line-money);
+}
+.work {
+  border-left: 10px solid var(--line-work);
+}

@@ -1,0 +1,29 @@
+.dot {
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 5px solid var(--color-ink);
+  background: var(--color-surface);
+  flex-shrink: 0;
+}
+
+.settle {
+  border-color: var(--line-settle);
+}
+.money {
+  border-color: var(--line-money);
+}
+.work {
+  border-color: var(--line-work);
+}
+
+.done.settle {
+  background: var(--line-settle);
+}
+.done.money {
+  background: var(--line-money);
+}
+.done.work {
+  background: var(--line-work);
+}
